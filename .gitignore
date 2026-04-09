@@ -1,0 +1,33 @@
+# Entorno virtual
+venv/
+env/
+.venv/
+emivenv/
+
+# Variables de entorno
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de VSCode
+.vscode/
+
+# Archivos de logs
+*.log
+
+# Archivos temporales
+*.tmp
+
+# Carpeta de uploads futura
+uploads/
+
+# Alembic migrations cache
+alembic/versions/__pycache__/
